@@ -1,0 +1,17 @@
+<section id="blog" class="py-16 md:py-24 animate-fade-in-up" style="animation-delay: 500ms;">
+  <h2 class="text-3xl font-bold mb-8 text-light-text dark:text-dark-text relative inline-block">
+    Writing & Publications
+    <span class="absolute -bottom-2 left-0 w-1/2 h-1 bg-light-accent dark:bg-dark-accent"></span>
+  </h2>
+  <div class="space-y-6">
+    @for (post of posts(); track post.title) {
+      <a [href]="post.url" target="_blank" rel="noopener noreferrer" class="block p-6 bg-light-card dark:bg-dark-card rounded-lg shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-transparent hover:border-light-accent/50 dark:hover:border-dark-accent/50">
+        <div class="flex flex-col sm:flex-row justify-between sm:items-center">
+          <h3 class="text-lg font-semibold text-light-text dark:text-dark-text mb-2 sm:mb-0">{{ post.title }}</h3>
+          <p class="text-sm text-light-text-secondary dark:text-dark-text-secondary flex-shrink-0">{{ post.date }}</p>
+        </div>
+        <p class="mt-2 text-md text-light-accent dark:text-dark-accent">{{ post.publication }}</p>
+      </a>
+    }
+  </div>
+</section>

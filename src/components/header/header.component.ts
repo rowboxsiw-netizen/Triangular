@@ -17,6 +17,7 @@ export class HeaderComponent {
     { href: '#skills', text: 'Skills' },
     { href: '#projects', text: 'Projects' },
     { href: '#experience', text: 'Experience' },
+    { href: '#blog', text: 'Blog' },
     { href: '#contact', text: 'Contact' },
   ];
 

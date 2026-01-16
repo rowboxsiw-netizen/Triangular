@@ -23,3 +23,10 @@ export interface Experience {
   description: string;
   tasks: string[];
 }
+
+export interface BlogPost {
+  title: string;
+  publication: string;
+  date: string;
+  url: string;
+}
