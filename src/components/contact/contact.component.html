@@ -1,0 +1,18 @@
+<section id="contact" class="py-16 md:py-24 text-center animate-fade-in-up" style="animation-delay: 500ms;">
+  <h2 class="text-3xl font-bold mb-4 text-light-text dark:text-dark-text">Get In Touch</h2>
+  <p class="max-w-2xl mx-auto mb-8 text-lg text-light-text-secondary dark:text-dark-text-secondary">
+    I'm always open to discussing new projects, creative ideas, or opportunities to be part of an amazing team. Feel free to reach out to me.
+  </p>
+  
+  <div class="flex justify-center items-center flex-wrap gap-6">
+    <a [href]="mailtoLink" class="inline-flex items-center gap-3 px-6 py-3 border border-light-accent dark:border-dark-accent text-light-accent dark:text-dark-accent rounded hover:bg-light-accent/10 dark:hover:bg-dark-accent/10 transition-colors duration-300 text-lg">
+      <img [ngSrc]="gmailIconUrl" alt="Gmail Icon" width="28" height="28" class="h-7 w-7">
+      <span>{{ email }}</span>
+    </a>
+
+    <a [href]="whatsAppUrl" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 px-6 py-3 border border-green-500 text-green-500 rounded hover:bg-green-500/10 transition-colors duration-300 text-lg">
+      <img [ngSrc]="whatsappIconUrl" alt="WhatsApp Icon" width="28" height="28" class="h-7 w-7">
+      <span>Message on WhatsApp</span>
+    </a>
+  </div>
+</section>

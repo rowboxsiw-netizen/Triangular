@@ -1,0 +1,21 @@
+<section id="skills" class="py-16 md:py-24 animate-fade-in-up" style="animation-delay: 200ms;">
+  <h2 class="text-3xl font-bold mb-8 text-light-text dark:text-dark-text relative inline-block">
+    My Skillset
+    <span class="absolute -bottom-2 left-0 w-1/2 h-1 bg-light-accent dark:bg-dark-accent"></span>
+  </h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+    @for (category of skillCategories(); track category.title) {
+      <div class="bg-light-card dark:bg-dark-card p-6 rounded-lg shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+        <h3 class="text-xl font-semibold mb-4 text-light-accent dark:text-dark-accent">{{ category.title }}</h3>
+        <ul class="space-y-2">
+          @for (skill of category.skills; track skill.name) {
+            <li class="flex items-center text-light-text-secondary dark:text-dark-text-secondary">
+              <svg class="w-4 h-4 mr-3 text-light-accent dark:text-dark-accent flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+              <span>{{ skill.name }}</span>
+            </li>
+          }
+        </ul>
+      </div>
+    }
+  </div>
+</section>
